@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`d8cb4b1`](https://github.com/stdlib-js/stdlib/commit/d8cb4b19ee3d31302acb0c26c52695928b5e37c7) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/logcdf` [(#16826)](https://github.com/stdlib-js/stdlib/pull/16826) _(by Razeen Shaheed)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`4227867`](https://github.com/stdlib-js/stdlib/commit/4227867abf3c72831166c6366810043ef9614f14) - **test:** migrate `stats/base/dists/frechet/logcdf` to ULP-based assertions [(#14720)](https://github.com/stdlib-js/stdlib/pull/14720) _(by Athan Reines)_
 -   [`cae5335`](https://github.com/stdlib-js/stdlib/commit/cae53357950b4c389b0020878c268995cd79d222) - **docs:** propagate develop fixes to sibling packages [(#12736)](https://github.com/stdlib-js/stdlib/pull/12736) _(by Philipp Burckhardt)_
 -   [`2ab835f`](https://github.com/stdlib-js/stdlib/commit/2ab835f6d0b8721ef7e604d7fdced904bed91443) - **docs:** refactor to use `logEachMap` in examples [(#11485)](https://github.com/stdlib-js/stdlib/pull/11485) _(by Lokesh Ranjan)_
@@ -28,11 +30,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Shubham
 
 </section>
